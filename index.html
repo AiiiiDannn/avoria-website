@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avoria · AI glasses that notice what you miss</title>
+<meta name="description" content="Avoria makes AI glasses for people with low vision, hearing loss or memory loss. The glasses see and hear what is around you and speak up before something goes wrong.">
+<meta name="theme-color" content="#ecedea">
+<!-- EDIT: after the custom domain is live, make og:image absolute (https://your-domain/assets/img/og.jpg) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Avoria · AI glasses that notice what you miss">
+<meta property="og:description" content="AI glasses for people with low vision, hearing loss or memory loss. They speak up before something goes wrong.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs><!--LOGO_DEFS--><path id="logo-tile" d="M9.00 0.00L28.00 0.00C32.97 0.00 37.00 4.03 37.00 9.00L37.00 28.00C37.00 32.97 32.97 37.00 28.00 37.00L9.00 37.00C4.03 37.00 0.00 32.97 0.00 28.00L0.00 9.00C0.00 4.03 4.03 0.00 9.00 0.00"/><path id="logo-lens" d="M16.23 29.97C16.06 29.95 15.91 29.93 15.89 29.92C15.87 29.90 15.78 29.88 15.68 29.87C15.44 29.84 14.87 29.67 14.59 29.55C13.58 29.11 12.76 28.40 12.24 27.49C11.96 27.00 11.79 26.58 11.67 26.06C11.64 25.94 11.61 25.83 11.60 25.81C11.55 25.70 11.48 24.94 11.49 24.41C11.49 23.83 11.55 23.10 11.62 22.88C11.64 22.81 11.68 22.63 11.71 22.47C11.93 21.35 12.45 20.06 13.22 18.75C13.76 17.82 14.43 16.94 15.25 16.06C16.26 14.97 17.38 14.06 18.61 13.30C18.97 13.07 19.71 12.67 19.95 12.57C20.06 12.52 20.23 12.44 20.33 12.40C20.69 12.23 21.38 11.98 21.78 11.87C21.83 11.86 21.97 11.82 22.09 11.78C22.57 11.65 23.27 11.54 23.89 11.51C25.55 11.42 26.72 11.71 27.86 12.49C28.13 12.67 28.70 13.21 28.90 13.48C29.06 13.70 29.31 14.10 29.42 14.33C29.61 14.73 29.82 15.34 29.86 15.64C29.88 15.75 29.90 15.88 29.92 15.93C29.93 15.98 29.96 16.26 29.98 16.54C30.01 16.96 30.01 17.18 29.98 17.61C29.96 17.91 29.94 18.20 29.92 18.26C29.91 18.31 29.87 18.49 29.85 18.66C29.83 18.82 29.77 19.07 29.74 19.21C29.51 20.04 29.36 20.48 29.19 20.88C29.13 21.01 29.07 21.17 29.05 21.23C29.00 21.37 28.58 22.19 28.44 22.45C27.36 24.32 25.87 26.01 24.08 27.36C23.71 27.65 22.91 28.17 22.41 28.46C22.17 28.60 21.96 28.71 21.95 28.71C21.95 28.71 21.75 28.80 21.52 28.91C21.01 29.16 20.97 29.17 20.65 29.29C20.51 29.34 20.31 29.42 20.19 29.46C19.76 29.62 19.45 29.70 18.83 29.82C18.66 29.85 18.47 29.89 18.40 29.91C18.05 29.99 16.75 30.03 16.23 29.97M18.03 27.74C18.31 27.70 18.83 27.57 19.01 27.51C19.06 27.49 19.23 27.43 19.38 27.38C19.75 27.27 19.85 27.23 20.43 26.96C20.61 26.87 20.76 26.80 20.76 26.80C20.78 26.80 21.37 26.46 21.58 26.34C22.71 25.64 23.90 24.63 24.86 23.55C25.30 23.07 25.96 22.19 26.25 21.72C26.31 21.61 26.41 21.46 26.45 21.39C26.66 21.04 27.01 20.34 27.16 19.96C27.22 19.80 27.29 19.62 27.33 19.54C27.48 19.18 27.66 18.44 27.72 17.98C27.84 17.14 27.80 16.50 27.61 15.85C27.48 15.42 27.19 14.93 26.88 14.63C26.56 14.32 26.47 14.28 26.47 14.49C26.47 14.61 26.39 15.12 26.37 15.16C26.36 15.17 26.33 15.31 26.30 15.47C26.20 15.99 25.97 16.79 25.85 17.02C25.82 17.07 25.80 17.12 25.80 17.14C25.80 17.28 25.24 18.46 24.90 19.06C23.68 21.14 21.95 23.00 19.99 24.32C19.41 24.71 19.26 24.80 18.79 25.05C18.70 25.10 18.56 25.18 18.48 25.23C18.41 25.27 18.34 25.31 18.33 25.31C18.32 25.31 18.21 25.36 18.09 25.42C16.90 25.97 15.52 26.39 14.59 26.47C14.47 26.48 14.36 26.49 14.35 26.51C14.31 26.54 14.38 26.63 14.57 26.83C14.83 27.10 15.04 27.25 15.37 27.42C15.70 27.58 16.04 27.69 16.33 27.74C16.44 27.76 16.57 27.78 16.60 27.78C16.73 27.80 17.83 27.77 18.03 27.74M13.98 24.73C14.18 24.69 14.41 24.62 14.47 24.59C14.50 24.58 14.55 24.56 14.58 24.56C14.67 24.56 15.56 24.25 15.83 24.13C15.90 24.09 16.05 24.03 16.18 23.98C16.39 23.89 16.46 23.85 17.06 23.54C17.40 23.36 18.12 22.92 18.39 22.73C18.49 22.66 18.65 22.55 18.73 22.49C18.87 22.40 19.09 22.23 19.52 21.88C20.08 21.43 21.06 20.48 21.55 19.92C21.96 19.45 22.62 18.58 22.87 18.18C22.92 18.09 23.04 17.90 23.13 17.77C23.51 17.16 24.00 16.17 24.24 15.53C24.48 14.88 24.58 14.58 24.67 14.16C24.70 14.03 24.74 13.88 24.75 13.83C24.77 13.78 24.77 13.73 24.76 13.72C24.74 13.69 24.34 13.67 24.09 13.68C23.71 13.70 23.07 13.81 22.77 13.90C22.71 13.92 22.63 13.94 22.61 13.94C22.50 13.94 21.90 14.16 21.44 14.36C21.34 14.40 21.25 14.44 21.24 14.44C21.21 14.44 20.78 14.65 20.58 14.77C20.49 14.81 20.34 14.89 20.26 14.94C19.56 15.32 18.48 16.11 17.89 16.65C17.20 17.29 16.58 17.95 16.11 18.53C15.84 18.87 15.29 19.64 15.15 19.89C15.11 19.97 15.04 20.07 15.01 20.12C14.81 20.43 14.38 21.31 14.25 21.66C14.22 21.74 14.15 21.93 14.10 22.07C13.84 22.79 13.70 23.56 13.69 24.26C13.69 24.74 13.70 24.80 13.79 24.77C13.83 24.76 13.91 24.74 13.98 24.73M10.09 25.49C9.96 25.42 9.50 25.00 9.28 24.75C8.85 24.25 8.56 23.74 8.31 23.00C7.89 21.79 7.90 20.05 8.33 18.55C8.40 18.30 8.47 18.04 8.49 17.97C8.54 17.80 8.66 17.44 8.72 17.32C8.76 17.23 8.89 16.93 8.99 16.68C9.16 16.25 9.90 14.94 10.13 14.63C10.16 14.59 10.25 14.46 10.33 14.34C11.07 13.24 12.36 11.87 13.56 10.92C14.36 10.28 15.34 9.64 16.11 9.26C16.84 8.91 16.97 8.85 17.78 8.55C18.22 8.39 18.88 8.22 19.28 8.16C19.40 8.14 19.55 8.12 19.61 8.10C20.13 7.97 21.67 7.97 22.12 8.09C22.19 8.11 22.34 8.14 22.44 8.16C22.89 8.23 23.43 8.44 24.04 8.77C24.32 8.93 24.82 9.33 25.07 9.60C25.27 9.81 25.50 10.10 25.50 10.14C25.50 10.20 25.45 10.19 25.18 10.08C25.05 10.02 24.83 9.95 24.71 9.92C24.58 9.88 24.47 9.84 24.45 9.83C24.44 9.82 24.31 9.80 24.17 9.78C23.07 9.61 22.48 9.60 21.34 9.76C21.13 9.79 20.93 9.83 20.88 9.84C20.83 9.86 20.70 9.89 20.60 9.92C20.11 10.03 18.96 10.40 18.86 10.49C18.84 10.50 18.75 10.54 18.65 10.57C18.30 10.71 17.35 11.20 17.01 11.41C16.91 11.48 16.82 11.53 16.81 11.53C16.76 11.53 15.91 12.13 15.47 12.46C14.77 13.00 13.77 13.93 13.22 14.56C13.13 14.67 13.02 14.78 12.99 14.82C12.63 15.21 11.81 16.35 11.46 16.94C11.11 17.54 10.69 18.35 10.55 18.71C10.41 19.05 10.30 19.36 10.26 19.49C10.23 19.56 10.20 19.66 10.18 19.70C10.13 19.79 10.02 20.19 9.93 20.59C9.89 20.76 9.85 20.90 9.85 20.91C9.83 20.95 9.70 21.83 9.66 22.16C9.63 22.56 9.65 23.46 9.71 23.77C9.88 24.66 9.96 24.93 10.15 25.37C10.18 25.44 10.20 25.51 10.19 25.51C10.18 25.52 10.14 25.51 10.09 25.49" fill-rule="evenodd"/><path id="logo-word" d="M47.82 28.00C47.06 28.00 46.83 27.63 47.12 26.89L54.42 9.98C55.20 8.11 57.02 7.00 59.02 7.00C61.10 7.00 62.84 8.11 63.71 9.98L70.92 26.89C71.15 27.63 70.89 28.00 70.14 28.00L68.05 28.00C67.47 28.00 67.07 27.72 66.84 27.15L60.32 11.59C59.80 10.23 58.24 10.23 57.72 11.59L51.12 27.15C50.88 27.72 50.48 28.00 49.90 28.00L47.82 28.00M70.00 8.00L71.45 8.00C72.08 8.00 72.53 8.37 72.82 9.11L79.15 24.32C79.49 25.17 80.52 25.17 80.94 24.24L87.27 9.02C87.56 8.34 88.01 8.00 88.64 8.00L89.93 8.00C90.89 8.00 91.21 8.48 90.87 9.45L84.02 26.11C83.25 27.89 81.88 29.00 79.92 29.00C77.95 29.00 76.58 27.89 75.81 26.19L69.14 9.62C68.80 8.60 69.08 8.06 70.00 8.00M103.00 7.00C109.16 7.00 114.00 11.87 114.00 17.96C114.00 24.04 109.16 29.00 103.00 29.00C96.75 29.00 92.00 24.13 92.00 17.96C92.00 11.87 96.75 7.00 103.00 7.00M103.00 10.48C98.86 10.48 95.70 13.78 95.70 17.96C95.70 22.13 98.86 25.43 103.00 25.43C107.14 25.43 110.30 22.13 110.30 17.96C110.30 13.78 107.14 10.48 103.00 10.48M118.10 29.00C117.37 29.00 117.00 28.62 117.00 27.85L117.00 10.90C117.00 8.60 118.44 7.00 120.74 7.00L128.12 7.00C131.94 7.00 135.00 10.10 135.00 13.92C135.00 17.47 132.54 20.31 129.06 20.93L134.74 28.02C135.14 28.67 134.94 29.00 134.15 29.00L132.11 29.00C131.66 29.00 131.26 28.79 130.92 28.38L125.32 21.02L120.48 21.02L120.48 27.85C120.48 28.62 120.11 29.00 119.38 29.00L118.10 29.00M120.48 17.73L127.95 17.73C129.99 17.73 131.52 16.05 131.52 14.01C131.52 11.88 129.99 10.37 127.95 10.37L121.50 10.37C120.82 10.37 120.48 10.76 120.48 11.52L120.48 17.73M141.83 7.00L140.17 7.00C139.52 7.00 139.00 7.48 139.00 8.07L139.00 27.93C139.00 28.52 139.52 29.00 140.17 29.00L141.83 29.00C142.48 29.00 143.00 28.52 143.00 27.93L143.00 8.07C143.00 7.48 142.48 7.00 141.83 7.00M145.81 28.00C145.06 28.00 144.83 27.63 145.12 26.89L152.42 9.98C153.20 8.11 155.02 7.00 157.02 7.00C159.10 7.00 160.84 8.11 161.71 9.98L168.92 26.89C169.15 27.63 168.89 28.00 168.14 28.00L166.05 28.00C165.47 28.00 165.07 27.72 164.84 27.15L158.32 11.59C157.80 10.23 156.24 10.23 155.72 11.59L149.12 27.15C148.88 27.72 148.48 28.00 147.90 28.00L145.81 28.00"/><!--/LOGO_DEFS--></defs>
+  <!-- the three short strokes the sketches draw beside the glasses when they speak -->
+  <symbol id="i-speak" viewBox="0 0 16 16"><path d="M4 5.2c1.1.8 1.1 4.8 0 5.6M7.6 3.4c2 1.5 2 7.7 0 9.2M11.2 1.6c2.9 2.3 2.9 10.5 0 12.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h9.5M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 16 16"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 16 16"><path d="M4 2.8h2.6v10.4H4zM9.4 2.8H12v10.4H9.4z" fill="currentColor"/></symbol>
+  <symbol id="i-sound-off" viewBox="0 0 16 16"><path d="M2 6h2.6L8 3v10L4.6 10H2z" fill="currentColor"/><path d="m10.5 6 3.5 4m0-4-3.5 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-sound-on" viewBox="0 0 16 16"><path d="M2 6h2.6L8 3v10L4.6 10H2z" fill="currentColor"/><path d="M10.4 5.6c.9.7.9 4.1 0 4.8M12.6 3.9c1.9 1.6 1.9 6.6 0 8.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" data-on="hero">
+  <div class="wrap nav__row">
+    <a class="nav__logo" href="#top" aria-label="Avoria, back to top">
+      <svg viewBox="0 0 169.2 37" aria-hidden="true" focusable="false"><mask id="nav-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="169.2" height="37"><rect width="169.2" height="37" fill="#fff"/><use href="#logo-lens" fill="#000"/></mask><use href="#logo-tile" mask="url(#nav-cut)" fill="currentColor"/><use href="#logo-word" fill="currentColor"/></svg>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#glasses">The glasses</a>
+      <a href="#what">What it does</a>
+      <a href="#how">How it works</a>
+      <a href="#research">Research</a>
+      <a href="#team">Team</a>
+    </nav>
+    <a class="nav__cta" href="#contact">Contact</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Sections" hidden>
+    <a href="#glasses">The glasses</a>
+    <a href="#what">What it does</a>
+    <a href="#how">How it works</a>
+    <a href="#research">Research</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- 1 · What is this? -->
+  <section class="hero screen" id="top" data-theme="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1>AI glasses that notice what you miss.</h1>
+        <p>Avoria glasses see and hear what is around you, and speak up before something goes wrong. Built for people with low vision, hearing loss or memory loss, and for the families who help them.</p>
+        <a class="btn" href="#how">Watch it work <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="hero__media">
+        <img class="hero__still" src="assets/img/hero-glasses.webp" alt="Avoria glasses: a round black frame with a small camera at each upper corner." width="1652" height="691">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Why would anyone need it? -->
+  <section class="problem screen" id="problem" data-theme="night">
+    <div class="wrap">
+      <h2 class="problem__title">Today’s devices answer when asked, or call for help after a fall.</h2>
+
+      <div class="moments">
+        <div class="moments__col">
+          <p class="moments__label">The problem goes unseen</p>
+          <ul>
+            <li>“I didn’t see the wet floor.”</li>
+            <li>“I can’t read that sign.”</li>
+          </ul>
+        </div>
+        <div class="moments__col">
+          <p class="moments__label">They have to stop and ask</p>
+          <ul>
+            <li>“Where did I put my keys?”</li>
+            <li>“Which button heats this up?”</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="problem__facts">
+        <p>Either way, help comes late. A device that waits for a question cannot warn you about something you have not noticed.</p>
+        <p><strong>70 million Americans</strong> live with a sensory, cognitive or mobility impairment. More than half of them are under 65.<a class="fn" href="#src-1" aria-label="Source 1">1</a></p>
+      </div>
+
+      <p class="problem__next">Avoria is built to speak first.</p>
+
+      <p class="problem__src" id="src-1">1. CDC Behavioral Risk Factor Surveillance System 2022, adults 18 and older, each person counted once. Age split: US Census American Community Survey 2025. The four quotes are examples, not interview quotes.</p>
+    </div>
+  </section>
+
+  <!-- 3 · What does it look like? (scrolling turns the glasses) -->
+  <section class="glasses" id="glasses" data-theme="studio" aria-label="The glasses">
+    <div class="glasses__track">
+      <div class="glasses__stage">
+        <div class="glasses__copy wrap">
+          <div class="callout is-on" data-in="0" data-out="0.15">
+            <h2>They look like ordinary glasses.</h2>
+            <p>Two small cameras sit at the corners of the frame.</p>
+          </div>
+          <div class="callout" data-in="0.25" data-out="0.45">
+            <h2>Speakers and microphones are built into the frame.</h2>
+            <p>You ask out loud, and the glasses answer you directly.</p>
+          </div>
+          <div class="callout" data-in="0.56" data-out="0.77">
+            <h2>Your phone does the thinking.</h2>
+            <p>The glasses stream what they see and hear to the Avoria app. Simple tasks stay on the phone. Hard questions go to our model in the cloud.</p>
+          </div>
+          <div class="callout" data-in="0.88" data-out="1.01">
+            <h2>Made to be worn all day.</h2>
+            <p>Our own glasses are in design. The recordings on this page were made with Project Aria research glasses from Meta, running the Avoria system.</p>
+          </div>
+        </div>
+        <div class="glasses__view">
+          <canvas class="glasses__canvas" role="img" aria-label="Avoria glasses turning as you scroll: a round black frame with a camera at each upper corner."></canvas>
+          <img class="glasses__still" src="assets/seq/lg/017.webp" alt="" width="1600" height="785">
+        </div>
+        <ol class="glasses__steps" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · What can it do for me? -->
+  <section class="what screen" id="what" data-theme="paper">
+    <div class="wrap what__layout">
+      <div class="what__side">
+        <h2 class="what__title">What it says in those moments</h2>
+        <div class="what__tabs" role="tablist" aria-label="What Avoria does">
+          <button class="tab" role="tab" id="tab-sense" aria-controls="panel-sense" aria-selected="true">
+            <span class="tab__name">Sense</span>
+            <span class="tab__line">Warns about hazards and alarms before they become emergencies.</span>
+            <span class="tab__timer" aria-hidden="true"></span>
+          </button>
+          <button class="tab" role="tab" id="tab-understand" aria-controls="panel-understand" aria-selected="false" tabindex="-1">
+            <span class="tab__name">Understand</span>
+            <span class="tab__line">Reads signs and labels, and tells you what they mean for you.</span>
+            <span class="tab__timer" aria-hidden="true"></span>
+          </button>
+          <button class="tab" role="tab" id="tab-remember" aria-controls="panel-remember" aria-selected="false" tabindex="-1">
+            <span class="tab__name">Remember</span>
+            <span class="tab__line">Remembers where you left things and when to take your pills.</span>
+            <span class="tab__timer" aria-hidden="true"></span>
+          </button>
+          <button class="tab" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" tabindex="-1">
+            <span class="tab__name">Guide</span>
+            <span class="tab__line">Talks you through tasks, like using the microwave.</span>
+            <span class="tab__timer" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="what__note">Illustrated examples. The recordings below are real.</p>
+      </div>
+        <div class="what__stage">
+          <figure class="panel is-on" role="tabpanel" id="panel-sense" aria-labelledby="tab-sense">
+            <img src="assets/img/sketch/sense.webp" alt="Pencil sketch: an older woman in round black glasses slows down in a hallway. A puddle lies on the floor a few steps ahead." width="815" height="988" decoding="async">
+            <figcaption>
+              <p class="said said--without"><span class="said__tag">Without Avoria</span>“I didn’t see the wet floor.”</p>
+              <p class="said said--with"><span class="said__tag"><svg class="i" aria-hidden="true"><use href="#i-speak"/></svg>Avoria, before she asks</span>“Careful, there’s water on the floor ahead. Keep to your left and slow down.”</p>
+            </figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="panel-understand" aria-labelledby="tab-understand">
+            <img src="assets/img/sketch/understand.webp" alt="Pencil sketch: the woman, seen from behind, looks up at an exit sign with an arrow pointing left." width="1036" height="970" loading="lazy" decoding="async">
+            <figcaption>
+              <p class="said said--without"><span class="said__tag">Without Avoria</span>“I can’t read that sign.”</p>
+              <p class="said said--with"><span class="said__tag"><svg class="i" aria-hidden="true"><use href="#i-speak"/></svg>Avoria</span>“That sign says Exit, and it points left. Turn left and follow it.”</p>
+            </figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="panel-remember" aria-labelledby="tab-remember">
+            <img src="assets/img/sketch/remember.webp" alt="Pencil sketch: in her kitchen, the woman turns toward the counter, where her keys lie next to a weekly pill box." width="959" height="949" loading="lazy" decoding="async">
+            <figcaption>
+              <p class="said said--without"><span class="said__tag">Without Avoria</span>“Where did I put my keys?”</p>
+              <p class="said said--with"><span class="said__tag"><svg class="i" aria-hidden="true"><use href="#i-speak"/></svg>Avoria</span>“On the kitchen counter, next to your pill box.”</p>
+            </figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="panel-guide" aria-labelledby="tab-guide">
+            <img src="assets/img/sketch/guide.webp" alt="Pencil sketch: the woman reaches toward the keypad of a microwave with her right hand." width="1050" height="950" loading="lazy" decoding="async">
+            <figcaption>
+              <p class="said said--without"><span class="said__tag">Without Avoria</span>“Which button heats this up?”</p>
+              <p class="said said--with"><span class="said__tag"><svg class="i" aria-hidden="true"><use href="#i-speak"/></svg>Avoria</span>“The second button on the right. Press it once, then press Start.”</p>
+            </figcaption>
+          </figure>
+        </div>
+    </div>
+  </section>
+
+  <!-- 5 · Does it really work? (real recordings and the system, in sync) -->
+  <section class="how screen" id="how" data-theme="night">
+    <div class="wrap">
+      <div class="how__head">
+        <h2>Three kinds of moments, three paths</h2>
+        <p>Hazards go straight to your ear. Simple tasks stay on the phone. Hard questions search the glasses’ memory first, then go to VISTA, our model in the cloud.</p>
+      </div>
+
+      <div class="picker" role="tablist" aria-label="Recordings">
+        <button class="picker__btn" role="tab" aria-selected="true" data-rec="wet-floor"><span class="picker__name">Wet floor</span><span class="picker__meta">Hazard · 7 s</span></button>
+        <button class="picker__btn" role="tab" aria-selected="false" data-rec="exit-sign" tabindex="-1"><span class="picker__name">Exit sign, then room E293</span><span class="picker__meta">Simple task · 14 s</span></button>
+        <button class="picker__btn" role="tab" aria-selected="false" data-rec="backpack" tabindex="-1"><span class="picker__name">Backpack</span><span class="picker__meta">Hard question · 15 s</span></button>
+      </div>
+
+      <div class="how__body">
+        <div class="player">
+          <div class="player__screen">
+            <video class="player__video" playsinline muted preload="metadata" poster="assets/video/rec-wet-floor.webp" src="assets/video/rec-wet-floor.mp4" aria-label="Recording through the glasses, with the Avoria phone app on the right and subtitles of what the glasses say."></video>
+          </div>
+          <div class="player__bar">
+            <button class="player__play" type="button" aria-label="Play"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></button>
+            <div class="player__track" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="player__fill"></span></div>
+            <span class="player__time">0:00 / 0:07</span>
+            <button class="player__sound" type="button" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-sound-off"/></svg><span>Sound off</span></button>
+          </div>
+        </div>
+
+        <div class="system">
+          <svg class="diagram" viewBox="0 0 520 446" role="img" aria-label="System diagram: camera, microphone and speaker on the glasses; Watch, Decide and Gemma on the phone; Memory and VISTA in the cloud. The parts light up as the recording plays."></svg>
+          <div class="log">
+            <p class="log__head">What the system does</p>
+            <ol class="log__list"></ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6 · Why should I trust it? (two screens: the model, then the papers) -->
+  <div class="research-stack">
+  <section class="research screen" id="research" data-theme="paper">
+    <div class="wrap research__top">
+      <div class="research__lead" data-reveal>
+        <h2>A model built to guide, not only to describe</h2>
+        <p>Today’s AI models can describe a scene, but they struggle to guide a person through it. We built VISTA to close that gap. It is an 8-billion-parameter model that combines first-person video with head motion, gaze and hand movement.</p>
+        <p class="research__pubs">The team behind Avoria has published more than 100 peer-reviewed papers at CVPR, ICLR, ICCV, ECCV, NeurIPS, CoRL, Science Advances and npj Digital Medicine. In 2026, four of them were Best Paper Finalists.</p>
+      </div>
+
+        <figure class="chart" data-reveal>
+          <figcaption>
+            <span class="chart__title">Guidance score on 997 first-person clips</span>
+            <span class="chart__sub">Recorded on smart glasses, 10 categories of everyday tasks. Higher is better.</span>
+          </figcaption>
+          <table class="chart__table">
+            <caption class="vh">Guidance score by model</caption>
+            <thead class="vh"><tr><th scope="col">Model</th><th scope="col">Score</th></tr></thead>
+            <tbody>
+              <tr class="is-ours" tabindex="0" data-tip="Rank 1 of the 15 models tested"><th scope="row">Our 8B model with VISTA</th><td><span class="bar" style="--v:3.74"></span><span class="val">3.74</span></td></tr>
+              <tr tabindex="0" data-tip="Google"><th scope="row">Gemini 3.1 Flash-Lite</th><td><span class="bar" style="--v:3.39"></span><span class="val">3.39</span></td></tr>
+              <tr tabindex="0" data-tip="OpenAI"><th scope="row">GPT-Realtime Mini</th><td><span class="bar" style="--v:2.91"></span><span class="val">2.91</span></td></tr>
+              <tr tabindex="0" data-tip="Best of the open models tested"><th scope="row">Best open model (14B)</th><td><span class="bar" style="--v:2.91"></span><span class="val">2.91</span></td></tr>
+              <tr tabindex="0" data-tip="Our model before VISTA training"><th scope="row">Same 8B model, before VISTA</th><td><span class="bar" style="--v:2.85"></span><span class="val">2.85</span></td></tr>
+            </tbody>
+          </table>
+          <p class="chart__src">VISTA ranks first of the 15 AI models tested. Scores come from one automatic judge. Tests with people, including blind and low-vision users, come next. Source: VISTA, Harvard AI &amp; Robotics Lab, <a href="https://arxiv.org/abs/2610.22822">arXiv 2610.22822</a>.</p>
+          <div class="chart__tip" role="tooltip" hidden></div>
+        </figure>
+    </div>
+  </section>
+
+  <section class="vista-screen screen" id="vista" data-theme="paper" aria-label="How VISTA reads a scene">
+    <div class="wrap">
+      <figure class="research__fig" data-reveal>
+        <figcaption>
+          <h3>How VISTA reads a scene</h3>
+          <p>Video from the glasses goes through a vision encoder. Motion, gaze and hand-tracking signals go through a separate sensor-fusion block. A language model combines both and writes guidance in plain language.</p>
+        </figcaption>
+        <img src="assets/img/research/vista-model.webp" alt="Diagram of the VISTA model: video frames from the glasses go through a vision encoder; sensor streams (motion, gaze, hand tracking) go through a sensor-fusion block; both feed a language model that writes the answer." width="1600" height="776" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="papers-screen screen" id="papers" data-theme="paper" aria-label="Recent papers">
+    <div class="wrap">
+      <div class="papers">
+        <div class="papers__intro" data-reveal>
+          <h3>Recent papers from the team</h3>
+          <p>We also organize workshops on Physical World AI (NeurIPS), Sense of Space (CVPR), Physical AI for Human Wellbeing (ICLR) and Verifiable Self-Improvement for Physical Intelligence (CVPR).</p>
+        </div>
+        <ul class="papers__list" data-reveal>
+          <li><img src="assets/img/research/gem-4d-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">GEM-4D</p><p class="papers__venue">ECCV 2026 · Best Paper Finalist, CVPR ’26 WMAS Workshop</p><p class="papers__with">Harvard, Princeton, MIT</p></div></li>
+          <li><img src="assets/img/research/stream3d-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">Stream3D</p><p class="papers__venue">ECCV 2026 Workshop · Best Paper Finalist, OpenSUN3D</p><p class="papers__with">Harvard, MIT</p></div></li>
+          <li><img src="assets/img/research/beyond-motion-primitives-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">Beyond Motion Primitives</p><p class="papers__venue">Best Paper Finalist, CVPR ’26 Sense of Space Workshop</p><p class="papers__with">Harvard</p></div></li>
+          <li><img src="assets/img/research/page-4d-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">PAGE-4D</p><p class="papers__venue">ICLR 2026</p><p class="papers__with">Harvard, MIT</p></div></li>
+          <li><img src="assets/img/research/vista-sensors-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">VISTA</p><p class="papers__venue">Under review</p><p class="papers__with">Harvard, University of Toronto</p></div></li>
+          <li><img src="assets/img/research/steeract-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">SteerAct</p><p class="papers__venue">Under review</p><p class="papers__with">Harvard, Princeton, MIT, Stanford</p></div></li>
+          <li><img src="assets/img/research/t-wla-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">T-WLA</p><p class="papers__venue">Under review</p><p class="papers__with">Harvard, MIT</p></div></li>
+          <li><img src="assets/img/research/honeycomb-thumb.webp" alt="" loading="lazy" decoding="async"><div><p class="papers__name">Honeycomb</p><p class="papers__venue">Under review</p><p class="papers__with">Harvard, MIT</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- 7 · Who is behind it?  EDIT: replace every [bracketed] item; put photos in assets/img/team/ (see README) -->
+  <section class="team screen" id="team" data-theme="light">
+    <div class="wrap team__layout">
+      <div class="team__head">
+        <h2>The team</h2>
+        <p>Avoria comes out of the Harvard AI &amp; Robotics Lab. Glasses like these need hardware, a real-time system and a model that understands the scene. We have all three in one lab.</p>
+      </div>
+
+      <div class="team__body">
+      <div class="founders">
+        <article class="person person--lead">
+          <div class="person__photo" aria-hidden="true"></div>
+          <div class="person__text">
+            <p class="person__name">[Name]</p>
+            <p class="person__role">Co-founder · [Title]</p>
+            <p class="person__bio">[One line: current position and the work they are known for.]</p>
+          </div>
+        </article>
+        <article class="person person--lead">
+          <div class="person__photo" aria-hidden="true"></div>
+          <div class="person__text">
+            <p class="person__name">[Name]</p>
+            <p class="person__role">Co-founder · [Title]</p>
+            <p class="person__bio">[One line: current position and the work they are known for.]</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="groups">
+        <div class="group">
+          <h3 class="group__name">Glasses design</h3>
+          <ul>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3 class="group__name">System and app development</h3>
+          <ul>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3 class="group__name">AI model research</h3>
+          <ul>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+            <li class="person"><div class="person__photo" aria-hidden="true"></div><div class="person__text"><p class="person__name">[Name]</p><p class="person__role">[Background]</p></div></li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · Where is this going? (robots appear only here) -->
+  <section class="vision screen" id="vision" data-theme="paper">
+    <div class="wrap vision__layout">
+      <div class="vision__text">
+        <h2>One model for helping people, from glasses to home robots</h2>
+        <p>Noticing that it is raining is the easy part. Knowing what it means for her is harder: she is about to leave, she may not have seen the weather, and one short sentence at the door helps more than a long explanation. Each time the glasses help, they see what happens next and learn when to speak.</p>
+        <dl class="vision__key">
+          <div><dt>Left lens · Today</dt><dd>The glasses notice the rain and remind her to take an umbrella.</dd></div>
+          <div><dt>Right lens · Later</dt><dd>The same judgment could let a home robot hand her the umbrella at the door.</dd></div>
+        </dl>
+      </div>
+      <figure class="vision__panel">
+        <img class="vision__img" src="assets/img/vision.webp" srcset="assets/img/vision-sm.webp 900w, assets/img/vision.webp 1672w" sizes="(max-width: 1672px) 100vw, 1672px" alt="Colored-pencil drawing inside the two lenses of a pair of glasses. Left lens: at home by a rainy window, a woman with a white cane hears her glasses mention the rain, and an umbrella stands next to her. A chain of small remembered scenes leads to the right lens, where a home robot hands her the umbrella at the front door." width="1672" height="865" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 9 · How do I get involved?  EDIT: replace contact@avoria.example and [contact email] -->
+  <section class="contact" id="contact" data-theme="night">
+    <div class="wrap">
+      <h2>Work with us</h2>
+      <ul class="contact__rows">
+        <li><a href="mailto:contact@avoria.example?subject=Pilot%20with%20Avoria">
+          <span class="row__who">Clinics and assisted living</span>
+          <span class="row__what">Run a pilot of the current system with your patients or residents.</span>
+          <span class="row__cta">Plan a pilot <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="mailto:contact@avoria.example?subject=Trial%20glasses">
+          <span class="row__who">Families and future users</span>
+          <span class="row__what">Ask to join the first group of trial users.</span>
+          <span class="row__cta">Join the trial list <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="mailto:contact@avoria.example?subject=Research%20collaboration">
+          <span class="row__who">Researchers and partners</span>
+          <span class="row__what">Work with us on AI that helps people in the physical world.</span>
+          <span class="row__cta">Start a conversation <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a href="mailto:contact@avoria.example?subject=Investor%20inquiry">
+          <span class="row__who">Investors</span>
+          <span class="row__what">Talk to the founders about the company and the plan for the next 12 months.</span>
+          <span class="row__cta">Contact the founders <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+      </ul>
+      <p class="contact__mail">Or write to <a href="mailto:contact@avoria.example">[contact email]</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" data-theme="night">
+  <div class="wrap foot__row">
+    <svg class="foot__logo" viewBox="0 0 169.2 37" role="img" aria-label="Avoria"><mask id="foot-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="169.2" height="37"><rect width="169.2" height="37" fill="#fff"/><use href="#logo-lens" fill="#000"/></mask><use href="#logo-tile" mask="url(#foot-cut)" fill="currentColor"/><use href="#logo-word" fill="currentColor"/></svg>
+    <p class="foot__lab">From the Harvard AI &amp; Robotics Lab</p>
+    <nav class="foot__links" aria-label="Footer">
+      <a href="#glasses">The glasses</a><a href="#how">How it works</a><a href="#research">Research</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap foot__small">
+    <p>© 2026 Avoria. Recordings on this page were made with Project Aria research glasses provided by Meta.</p>
+  </div>
+</footer>
+
+<script src="js/timeline.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

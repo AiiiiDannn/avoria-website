@@ -1,0 +1,4 @@
+# build scripts and scratch files stay local (they point at source files outside this repo)
+_build/
+.DS_Store
+.claude/
