@@ -595,3 +595,19 @@ button { font: inherit; color: inherit; }
 }
 
 @media (prefers-reduced-motion: reduce) { .js [data-reveal] { opacity: 1; transform: none; } }
+
+/* =====================================================================================================
+   Level-3 headings: the labels that name a block of content (group names, column names, the log, the
+   chart, the two lenses). One size between body text and section titles, full-strength colour.
+   ===================================================================================================== */
+:root { --fs-h3: clamp(18px, min(1.6vw, 2.5vh), 30px); }
+.moments__label, .log__head, .chart__title, .group__name, .vision__key dt { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; }
+.moments__label, .log__head { color: var(--on-night); }
+.chart__title, .group__name, .vision__key dt { color: var(--ink); }
+/* "Without / With Avoria" marks a quote, not a block: one step up from before, still below the headings */
+.said__tag { font-size: 14px; font-weight: 600; }
+.said--without .said__tag { color: var(--ink-2); }
+@media (min-width: 900px) and (min-height: 560px) {
+  .moments__label, .log__head, .chart__title, .group__name, .vision__key dt { font-size: var(--fs-h3); }
+  .said__tag { font-size: var(--fs-small); }
+}
